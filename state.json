@@ -496,7 +496,7 @@
  },
  "product-1242": {
   "name": "HMT Kannadiga Ladi..",
-  "status": "unconfirmed",
+  "status": "in_stock",
   "category": "Women's"
  },
  "product-1241": {
@@ -591,7 +591,7 @@
  },
  "product-1254": {
   "name": "HMT Kannadiga Ladi..",
-  "status": "unconfirmed",
+  "status": "in_stock",
   "category": "Women's"
  },
  "product-1255": {
@@ -628,8 +628,5 @@
   "name": "HMT Tareeq Quartz ..",
   "status": "unavailable",
   "category": "Men's"
- },
- "_health": {
-  "broken": true
  }
 }
