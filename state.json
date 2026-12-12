@@ -141,7 +141,7 @@
  },
  "product-1213": {
   "name": "HMT Elegance EGGL ..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1208": {
@@ -648,5 +648,10 @@
   "name": "HMT Vivek Quartz S..",
   "status": "unavailable",
   "category": "Men's"
+ },
+ "product-1209": {
+  "name": "HMT Elegance ELGL ..",
+  "status": "unavailable",
+  "category": "Women's"
  }
 }
