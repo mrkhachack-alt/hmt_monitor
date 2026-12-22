@@ -161,7 +161,7 @@
  },
  "product-1205": {
   "name": "HMT Sangam MGSS 06..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1182": {
@@ -711,7 +711,7 @@
  },
  "product-701": {
   "name": "HMT Utsav BLN 02 I..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Women's"
  },
  "product-702": {
