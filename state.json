@@ -176,7 +176,7 @@
  },
  "product-1178": {
   "name": "HMT Men's Gandabe..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1171": {
@@ -221,7 +221,7 @@
  },
  "product-1135": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1115": {
@@ -456,7 +456,7 @@
  },
  "product-194": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-178": {
@@ -541,7 +541,7 @@
  },
  "product-1177": {
   "name": "HMT Women's Gandab..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Women's"
  },
  "product-1022": {
@@ -728,5 +728,25 @@
   "name": "HMT Utsav BLN 02 I..",
   "status": "unavailable",
   "category": "Women's"
+ },
+ "product-1261": {
+  "name": "HMT Stellar DASL 0..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1260": {
+  "name": "HMT Stellar DASL 0..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1259": {
+  "name": "HMT Stellar DASL 0..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1258": {
+  "name": "HMT Sangam MGSS 06..",
+  "status": "unavailable",
+  "category": "Men's"
  }
 }
