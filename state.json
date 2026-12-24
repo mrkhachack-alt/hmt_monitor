@@ -1,12 +1,12 @@
 {
  "product-523": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-522": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1251": {
@@ -161,7 +161,7 @@
  },
  "product-1205": {
   "name": "HMT Sangam MGSS 06..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1182": {
@@ -176,7 +176,7 @@
  },
  "product-1178": {
   "name": "HMT Men's Gandabe..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1171": {
@@ -221,7 +221,7 @@
  },
  "product-1135": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1115": {
@@ -456,7 +456,7 @@
  },
  "product-194": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-178": {
@@ -591,7 +591,7 @@
  },
  "product-1254": {
   "name": "HMT Kannadiga Ladi..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Women's"
  },
  "product-1255": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-569": {
@@ -751,16 +751,21 @@
  },
  "product-1264": {
   "name": "HMT Men's Tareeq A..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1263": {
   "name": "HMT Men's Tareeq A..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1262": {
   "name": "HMT Men's Tareeq A..",
+  "status": "in_stock",
+  "category": "Men's"
+ },
+ "product-992": {
+  "name": "HMT Himalaya Quart..",
   "status": "unavailable",
   "category": "Men's"
  }
