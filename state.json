@@ -1,12 +1,12 @@
 {
  "product-523": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-522": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1251": {
@@ -136,7 +136,7 @@
  },
  "product-1215": {
   "name": "HMT Men's Gandaber..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1213": {
@@ -221,7 +221,7 @@
  },
  "product-1135": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1115": {
@@ -416,7 +416,7 @@
  },
  "product-405": {
   "name": "HMT Stellar DASS 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-402": {
@@ -456,7 +456,7 @@
  },
  "product-194": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-178": {
@@ -656,7 +656,7 @@
  },
  "product-211": {
   "name": "HMT Economic OGSL ..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1049": {
@@ -701,7 +701,7 @@
  },
  "product-408": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-394": {
@@ -768,5 +768,45 @@
   "name": "HMT Himalaya Quart..",
   "status": "unavailable",
   "category": "Men's"
+ },
+ "product-1267": {
+  "name": "HMT Himalaya Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1266": {
+  "name": "HMT Himalaya Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1265": {
+  "name": "HMT Himalaya Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1047": {
+  "name": "HMT Utsav BLN 01 B..",
+  "status": "in_stock",
+  "category": "Women's"
+ },
+ "product-1056": {
+  "name": "HMT Utsav BLN 01 B..",
+  "status": "unavailable",
+  "category": "Women's"
+ },
+ "product-1048": {
+  "name": "HMT Utsav BLN 01 I..",
+  "status": "unavailable",
+  "category": "Women's"
+ },
+ "product-380": {
+  "name": "HMT Utsav BLN 01 B..",
+  "status": "unavailable",
+  "category": "Women's"
+ },
+ "product-376": {
+  "name": "HMT Utsav BLN 01 I..",
+  "status": "unavailable",
+  "category": "Women's"
  }
 }
