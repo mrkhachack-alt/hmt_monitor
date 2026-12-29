@@ -96,12 +96,12 @@
  },
  "product-1224": {
   "name": "HMT Men's Tareeq A..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1223": {
   "name": "HMT Men's Tareeq A..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1222": {
@@ -221,7 +221,7 @@
  },
  "product-1135": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1115": {
@@ -416,7 +416,7 @@
  },
  "product-405": {
   "name": "HMT Stellar DASS 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-402": {
@@ -661,7 +661,7 @@
  },
  "product-1049": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1039": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-569": {
@@ -786,7 +786,7 @@
  },
  "product-1047": {
   "name": "HMT Utsav BLN 01 B..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Women's"
  },
  "product-1056": {
@@ -808,5 +808,25 @@
   "name": "HMT Utsav BLN 01 I..",
   "status": "unavailable",
   "category": "Women's"
+ },
+ "product-1271": {
+  "name": "HMT Kohinoor Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1270": {
+  "name": "HMT Kohinoor Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1269": {
+  "name": "HMT Kohinoor Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1268": {
+  "name": "HMT Kohinoor Quart..",
+  "status": "unavailable",
+  "category": "Men's"
  }
 }
