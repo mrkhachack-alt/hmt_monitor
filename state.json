@@ -41,7 +41,7 @@
  },
  "product-1244": {
   "name": "HMT Kannadiga Gent..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1239": {
@@ -96,12 +96,12 @@
  },
  "product-1224": {
   "name": "HMT Men's Tareeq A..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1223": {
   "name": "HMT Men's Tareeq A..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1222": {
@@ -136,7 +136,7 @@
  },
  "product-1215": {
   "name": "HMT Men's Gandaber..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1213": {
@@ -161,7 +161,7 @@
  },
  "product-1205": {
   "name": "HMT Sangam MGSS 06..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1182": {
@@ -176,7 +176,7 @@
  },
  "product-1178": {
   "name": "HMT Men's Gandabe..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1171": {
@@ -311,7 +311,7 @@
  },
  "product-881": {
   "name": "HMT NASS 13 Blue",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-880": {
@@ -321,7 +321,7 @@
  },
  "product-872": {
   "name": "HMT NASS 11 Blue",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-860": {
@@ -346,12 +346,12 @@
  },
  "product-808": {
   "name": "HMT NASS 12 Blue",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-807": {
   "name": "HMT NASS 12 Black",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-706": {
@@ -371,7 +371,7 @@
  },
  "product-673": {
   "name": "HMT NASS 13 White",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-672": {
@@ -661,7 +661,7 @@
  },
  "product-1049": {
   "name": "HMT Himalaya Quart..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1039": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-569": {
@@ -786,7 +786,7 @@
  },
  "product-1047": {
   "name": "HMT Utsav BLN 01 B..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Women's"
  },
  "product-1056": {
@@ -828,5 +828,30 @@
   "name": "HMT Kohinoor Quart..",
   "status": "unavailable",
   "category": "Men's"
+ },
+ "product-1276": {
+  "name": "HMT Kohinoor Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1275": {
+  "name": "HMT Stellar DASL 0..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1273": {
+  "name": "HMT Kedar Premium ..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1272": {
+  "name": "HMT Himalaya Quart..",
+  "status": "unavailable",
+  "category": "Men's"
+ },
+ "product-1274": {
+  "name": "HMT Women's Gandab..",
+  "status": "in_stock",
+  "category": "Women's"
  }
 }
