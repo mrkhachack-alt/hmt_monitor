@@ -156,7 +156,7 @@
  },
  "product-1206": {
   "name": "HMT Sangam MGSS 06..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1205": {
@@ -191,7 +191,7 @@
  },
  "product-1166": {
   "name": "HMT Vijay Lum Quar..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1154": {
@@ -221,7 +221,7 @@
  },
  "product-1135": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1115": {
@@ -301,7 +301,7 @@
  },
  "product-908": {
   "name": "HMT Kedar Premium ..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-907": {
@@ -351,7 +351,7 @@
  },
  "product-807": {
   "name": "HMT NASS 12 Black",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-706": {
@@ -401,7 +401,7 @@
  },
  "product-521": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-407": {
@@ -661,7 +661,7 @@
  },
  "product-1049": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1039": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-569": {
@@ -741,7 +741,7 @@
  },
  "product-1259": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1258": {
@@ -771,12 +771,12 @@
  },
  "product-1267": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1266": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1265": {
@@ -836,12 +836,12 @@
  },
  "product-1275": {
   "name": "HMT Stellar DASL 0..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1273": {
   "name": "HMT Kedar Premium ..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1272": {
@@ -853,5 +853,15 @@
   "name": "HMT Women's Gandab..",
   "status": "in_stock",
   "category": "Women's"
+ },
+ "product-1277": {
+  "name": "HMT INOX IXGL 11 W..",
+  "status": "in_stock",
+  "category": "Men's"
+ },
+ "product-189": {
+  "name": "HMT INOX IXGS 11 W..",
+  "status": "in_stock",
+  "category": "Men's"
  }
 }
