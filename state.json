@@ -161,7 +161,7 @@
  },
  "product-1205": {
   "name": "HMT Sangam MGSS 06..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1182": {
@@ -176,7 +176,7 @@
  },
  "product-1178": {
   "name": "HMT Men's Gandabe..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1171": {
@@ -661,7 +661,7 @@
  },
  "product-1049": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-1039": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "unavailable",
+  "status": "in_stock",
   "category": "Men's"
  },
  "product-569": {
@@ -851,7 +851,7 @@
  },
  "product-1274": {
   "name": "HMT Women's Gandab..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Women's"
  },
  "product-1277": {
