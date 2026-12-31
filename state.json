@@ -136,7 +136,7 @@
  },
  "product-1215": {
   "name": "HMT Men's Gandaber..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1213": {
@@ -456,7 +456,7 @@
  },
  "product-194": {
   "name": "HMT Stellar DASL 0..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-178": {
@@ -501,7 +501,7 @@
  },
  "product-1241": {
   "name": "HMT Kannadiga Ladi..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Women's"
  },
  "product-1240": {
@@ -541,7 +541,7 @@
  },
  "product-1177": {
   "name": "HMT Women's Gandab..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Women's"
  },
  "product-1022": {
@@ -661,7 +661,7 @@
  },
  "product-1049": {
   "name": "HMT Himalaya Quart..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1039": {
@@ -686,7 +686,7 @@
  },
  "product-1050": {
   "name": "HMT Himalaya Quart..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-569": {
@@ -856,12 +856,12 @@
  },
  "product-1277": {
   "name": "HMT INOX IXGL 11 W..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-189": {
   "name": "HMT INOX IXGS 11 W..",
-  "status": "in_stock",
+  "status": "unavailable",
   "category": "Men's"
  },
  "product-1278": {
